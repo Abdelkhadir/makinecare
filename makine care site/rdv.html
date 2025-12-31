@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prendre Rendez-vous | MAKINECARE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light py-4 py-md-5">
+<form name="rendez-vous" method="POST" data-netlify="true" action="/succes.html"></form>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                    <div class="row g-0">
+                        
+                        <div class="col-md-5 bg-primary text-white p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <a href="index.html" class="text-white text-decoration-none mb-4 fw-bold">
+                                <i class="fas fa-arrow-left me-2"></i> Retour au site
+                            </a>
+                            <h2 class="fw-bold mb-4">Planifiez votre visite</h2>
+                            <p class="opacity-75 mb-4">Gagnez du temps en réservant votre créneau à l'avance. Notre équipe vous rappellera pour confirmer l'heure exacte.</p>
+                            
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-sm bg-white text-primary rounded-circle me-3"><i class="fas fa-phone-alt"></i></div>
+                                <span>+235 69 29 38 55</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-sm bg-white text-primary rounded-circle me-3"><i class="fas fa-map-marker-alt"></i></div>
+                                <span>Diguel Riyad, N'Djamena</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-7 bg-white p-4 p-md-5">
+                            <h3 class="fw-bold color-blue mb-4">Détails du Patient</h3>
+                            
+                            <form name="rendez-vous" method="POST" data-netlify="true" action="succees.html">
+                                <input type="hidden" name="form-name" value="rendez-vous" />
+
+                                <div class="row">
+                                    <div class="col-md-12 mb-3">
+                                        <label class="form-label small fw-bold">Nom Complet *</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text bg-light border-0"><i class="fas fa-user text-muted"></i></span>
+                                            <input type="text" name="nom" class="form-control bg-light border-0" placeholder="Ex: Ahmat Ali" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-12 mb-3">
+                                        <label class="form-label small fw-bold">Numéro de Téléphone *</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text bg-light border-0"><i class="fas fa-phone text-muted"></i></span>
+                                            <input type="tel" name="telephone" class="form-control bg-light border-0" placeholder="+235" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-12 mb-3">
+                                        <label class="form-label small fw-bold">Service Souhaité *</label>
+                                        <select name="service" class="form-select bg-light border-0" required>
+                                            <option value="consultation">Consultation Générale</option>
+                                            <option value="suivi-chronique">Suivi Diabète/HTA</option>
+                                            <option value="laboratoire">Examen de Laboratoire</option>
+                                            <option value="soins-infirmiers">Soins Infirmiers (Pansement/Injection)</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label small fw-bold">Date</label>
+                                        <input type="date" name="date" class="form-control bg-light border-0">
+                                    </div>
+                                    
+                                    <div class="col-md-6 mb-4">
+                                        <label class="form-label small fw-bold">Moment préféré</label>
+                                        <select name="moment" class="form-select bg-light border-0">
+                                            <option value="matin">Matin (07h - 12h)</option>
+                                            <option value="apres-midi">Après-midi (13h - 17h)</option>
+                                            <option value="soir">Soir (18h - 21h30)</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-12 mb-4">
+                                        <label class="form-label small fw-bold">Message ou précision (Optionnel)</label>
+                                        <textarea name="message" class="form-control bg-light border-0" rows="2" placeholder="Ex: C'est pour un renouvellement d'ordonnance..."></textarea>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-success w-100 py-3 fw-bold rounded-pill shadow">
+                                            Confirmer la demande <i class="fas fa-paper-plane ms-2"></i>
+                                        </button>
+                                        <p class="text-center text-muted mt-3 small">
+                                            <i class="fas fa-lock me-1"></i> Vos données sont sécurisées et confidentielles.
+                                        </p>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
